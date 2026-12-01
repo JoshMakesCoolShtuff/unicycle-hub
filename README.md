@@ -18,4 +18,3 @@ Design and fabrication of a dual-drive, two-speed unicycle hub.
 |---|---|
 | [docs/requirements.csv](docs/requirements.csv) | Design requirements with sources and verification methods |
 | [docs/references.csv](docs/references.csv) | References cited in the requirements |
-| [docs/decisions.md](docs/decisions.md) | Design decisions and their reasons |
